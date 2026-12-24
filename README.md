@@ -7,3 +7,9 @@ Trang ôn 274 câu trắc nghiệm: rút thẻ ngẫu nhiên, thi thử, tra c�
 - `anh-xem-truoc.png`, `bieu-tuong.png`: ảnh hiện khi gửi link và biểu tượng của trang.
 
 Muốn sửa một câu, mở `cau-hoi.json`, sửa chữ ở dòng của câu đó rồi lưu. Trang tự cập nhật sau vài phút.
+
+## Đặt trang này ở tài khoản GitHub khác
+
+1. Đăng nhập GitHub, bấm **Fork** ở đầu trang này rồi **Create fork**.
+2. Trong kho vừa tạo, mở **Settings → Pages**. Ở **Branch** chọn **main**, thư mục **/ (root)**, bấm **Save**.
+3. Đợi 1–2 phút, trang chạy ở `https://<tên tài khoản>.github.io/the-triet-hoc/`.
